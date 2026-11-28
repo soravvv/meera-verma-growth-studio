@@ -1,0 +1,24 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.centered {
+  composes: root;
+  align-items: center;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--color-teal);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: var(--font-size-h2);
+}

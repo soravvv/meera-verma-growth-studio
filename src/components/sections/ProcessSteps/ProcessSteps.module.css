@@ -1,0 +1,28 @@
+.section {
+  composes: container section from '../../../styles/layout.module.css';
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 3.5rem;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-mint);
+  color: var(--color-navy);
+  font-weight: 700;
+}
+
+.number {
+  color: var(--color-navy);
+  font-weight: 400;
+}
+
+@media (min-width: 1024px) {
+  .step {
+    min-height: 5rem;
+    padding: var(--space-4) var(--space-4);
+    font-size: var(--font-size-xl);
+  }
+}
