@@ -1,0 +1,33 @@
+/*
+ * Shared layout primitives. Components `composes:` these instead of
+ * repeating declarations.
+ */
+
+/* Centred content column: max 1290px with responsive side padding. */
+.container {
+  width: 100%;
+  max-width: calc(var(--container-max) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Vertical rhythm between page sections. */
+.section {
+  padding-top: var(--section-gap);
+}
+
+/* Unstyled list laid out as a grid: 1 column on phones, 3 from tablet up. */
+.threeColumnList {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 768px) {
+  .threeColumnList {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+}

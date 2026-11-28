@@ -1,0 +1,72 @@
+/*
+ * Design tokens — the single source of truth for brand values
+ * (INPUT_FILES/BRAND_ASSETS/BRAND_GUIDE.md). Components use these variables
+ * and never hard-code colours, sizes or spacing.
+ *
+ * Breakpoints (CSS variables can't be used inside @media, so component
+ * stylesheets repeat these literal widths — keep them in sync):
+ *   base     320px+   phones (mobile-first; 390px is the design reference)
+ *   tablet   768px+
+ *   desktop  1024px+  (1440px is the design reference)
+ */
+
+:root {
+  /* Brand palette */
+  --color-navy: #172d3c;
+  --color-teal: #167d79;
+  --color-mint: #e8f6f1;
+  --color-apricot: #f2b99f;
+  --color-off-white: #f8faf8;
+  --color-white: #ffffff;
+
+  /* Derived */
+  --color-teal-dark: #106561; /* button hover */
+  --color-text: #172d3c;
+  --color-text-muted: #4b5f6b;
+  --color-border: #d6e2de;
+  --color-input-bg: #f6f9f8;
+  --color-error: #b42318;
+  --color-focus: var(--color-teal);
+
+  /* Typography: self-hosted Lato (no remote font request) with system fallback */
+  --font-sans: 'Lato', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-size-sm: 0.875rem; /* 14px */
+  --font-size-base: 1rem; /* 16px */
+  --font-size-lg: 1.125rem; /* 18px */
+  --font-size-xl: 1.25rem; /* 20px */
+  --font-size-h3: 1.5rem; /* 24px */
+  --font-size-h2: clamp(1.625rem, 1.2rem + 1.6vw, 2.5rem); /* 26 → 40px */
+  --font-size-h1: clamp(2.1875rem, 1.45rem + 2.9vw, 3.5rem); /* 35 → 56px */
+
+  /* Spacing — 8px base scale */
+  --space-1: 0.25rem; /* 4 */
+  --space-2: 0.5rem; /* 8 */
+  --space-3: 0.75rem; /* 12 */
+  --space-4: 1rem; /* 16 */
+  --space-5: 1.5rem; /* 24 */
+  --space-6: 2rem; /* 32 */
+  --space-7: 2.5rem; /* 40 */
+  --space-8: 3rem; /* 48 */
+  --space-10: 4rem; /* 64 */
+  --space-12: 5rem; /* 80 */
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+
+  /* Layout */
+  --container-max: 1290px; /* brand guide */
+  --gutter: var(--space-4); /* 16px mobile padding (brand guide) */
+  --header-height: 72px;
+  --section-gap: var(--space-10);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: var(--space-6);
+    --header-height: 104px;
+    --section-gap: var(--space-12);
+  }
+}
