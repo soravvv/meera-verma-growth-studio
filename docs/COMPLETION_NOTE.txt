@@ -3,9 +3,8 @@ Job ID: TlSMB6eI9miuLSBB4WIr
 Completed: 28 November 2026
 Compensation: INR 987 (fixed, as agreed)
 
-REPOSITORY (private, per FEATURE_REQUIREMENTS.md)
+REPOSITORY (public)
 https://github.com/soravvv/meera-verma-growth-studio
-Read access for the project lead is granted on request (send a GitHub username).
 A full source snapshot (meera-verma-growth-studio-source.zip) is also in the
 submission Drive folder.
 
