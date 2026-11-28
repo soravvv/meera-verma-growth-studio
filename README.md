@@ -4,6 +4,7 @@ A responsive single-page React application that replaces the studio's legacy
 marketing page. It is built from the supplied 1440px desktop and 390px mobile
 designs and includes a client-side-only interest registration form.
 
+- **Live preview:** https://meera-verma-growth-studio.vercel.app
 - **Stack:** React 18 (function components + hooks) · Vite 5 · CSS Modules
 - **Quality:** ESLint with the Airbnb React/JSX config · Vitest + Testing Library
 - **Runtime dependencies:** `react`, `react-dom`, `prop-types`, `@fontsource/lato`
